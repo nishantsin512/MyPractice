@@ -1,12 +1,12 @@
-# itemName = input("Enter Itemm Nmme: ")
-# itemPrice = float(input("Enter Price: "))
-# discountPercentage = int(input("Enter Discount Percentage: "))
+itemName = input("Enter Itemm Nmme: ")
+itemPrice = float(input("Enter Price: "))
+discountPercentage = int(input("Enter Discount Percentage: "))
 
-# discountAmount = itemPrice * discountPercentage / 100
+discountAmount = itemPrice * discountPercentage / 100
 
-# finalPrice = itemPrice - discountAmount
+finalPrice = itemPrice - discountAmount
 
-# print("Final Price : ", round(finalPrice,2))
+print("Final Price : ", round(finalPrice,2))
 
 
 
